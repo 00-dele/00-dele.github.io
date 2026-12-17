@@ -102,6 +102,9 @@ p { margin: 0; text-wrap: pretty; }
 }
 .get:hover { opacity: .88; }
 .get:active { transform: scale(.98); }
+.get.soon { cursor: default; opacity: .72; }
+.get.soon:hover { opacity: .72; }
+.get.soon:active { transform: none; }
 .get.big { min-height: 56px; padding: 0 26px; font-size: 17px; }
 @media (max-width: 360px) { .get.big { padding: 0 18px; font-size: 16px; } }
 @media (max-width: 860px) { .links { display: none; } .lang { margin-inline-start: auto; } }
