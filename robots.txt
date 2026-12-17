@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://00-dele.github.io/sitemap.xml

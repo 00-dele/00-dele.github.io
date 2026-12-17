@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alter — Routine planner &amp; habit tracker</title>
+<meta name="description" content="A calm habit tracker: routines, to-dos, goals, a journal, an on-device assistant and a plant that grows with you. Free, and your records stay on your phone.">
+<link rel="canonical" href="https://00-dele.github.io/">
+<link rel="alternate" hreflang="ko" href="https://00-dele.github.io/ko/"><link rel="alternate" hreflang="en" href="https://00-dele.github.io/en/"><link rel="alternate" hreflang="ja" href="https://00-dele.github.io/ja/"><link rel="alternate" hreflang="zh-Hans" href="https://00-dele.github.io/zh/"><link rel="alternate" hreflang="zh-Hant" href="https://00-dele.github.io/zh_Hant/"><link rel="alternate" hreflang="de" href="https://00-dele.github.io/de/"><link rel="alternate" hreflang="es" href="https://00-dele.github.io/es/"><link rel="alternate" hreflang="fr" href="https://00-dele.github.io/fr/"><link rel="alternate" hreflang="pt" href="https://00-dele.github.io/pt/"><link rel="alternate" hreflang="pl" href="https://00-dele.github.io/pl/"><link rel="alternate" hreflang="ar" href="https://00-dele.github.io/ar/"><link rel="alternate" hreflang="x-default" href="https://00-dele.github.io/">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="16x16" href="img/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/icon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="img/icon-64.png">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function () {
+  var langs = ["ko", "en", "ja", "zh", "zh_Hant", "de", "es", "fr", "pt", "pl", "ar"];
+  var wanted = navigator.languages || [navigator.language || 'en'];
+  for (var i = 0; i < wanted.length; i++) {
+    var w = String(wanted[i]).toLowerCase(), l = w.slice(0, 2);
+    if (l === 'zh' && /hant|-(tw|hk|mo)\b/.test(w) && !/hans/.test(w)) l = 'zh_Hant';
+    if (langs.indexOf(l) >= 0) { location.replace(l + '/index.html'); return; }
+  }
+  location.replace('en/index.html');
+})();
+</script>
+</head>
+<body>
+<main class="doc"><div class="wrap">
+<img class="mark" src="img/icon-180.png" alt="" width="72" height="72">
+<h1>Alter</h1>
+<ul class="pick"><li><a href="ko/index.html" lang="ko" hreflang="ko">한국어</a></li><li><a href="en/index.html" lang="en" hreflang="en">English</a></li><li><a href="ja/index.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="zh/index.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="zh_Hant/index.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li><li><a href="de/index.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="es/index.html" lang="es" hreflang="es">Español</a></li><li><a href="fr/index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="pt/index.html" lang="pt" hreflang="pt">Português</a></li><li><a href="pl/index.html" lang="pl" hreflang="pl">Polski</a></li><li><a href="ar/index.html" lang="ar" hreflang="ar">العربية</a></li></ul>
+</div></main>
+</body>
+</html>
