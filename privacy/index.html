@@ -99,18 +99,30 @@ App Store가 처리합니다. 개발자는 결제 정보를 받지 않으며, �
 Anthropic의 Claude API로 가고, 답이 앱에 돌아옵니다. 중계 서버는 질문과
 답을 저장하지 않으며, 하루·시간당 사용량을 세기 위해 기기 번호와
 네트워크 주소를 한 방향으로 바꾼 값의 횟수만 이틀 동안 둡니다.
-Anthropic은 답을 만들기 위해 요청을 처리하며, Anthropic의 상업 약관과
-개인정보처리방침에 따라 남용 방지 등을 위해 일정 기간 보관할 수 있고
-모델 학습에는 쓰지 않습니다. 네트워크 주소는 Cloudflare가 연결을
-처리하면서 받습니다.</li>
+Anthropic은 답을 만들기 위해 요청을 처리하고, 받은 질문과 만든 답을 최대
+30일 안에 자동으로 지웁니다. 다만 사용 정책 위반으로 표시된 요청은
+입력과 답을 최대 2년, 안전 분류 점수를 최대 7년까지 보관할 수 있습니다.
+Anthropic의 상업 약관에 따라 이 내용은 모델 학습에 쓰이지 않습니다.
+네트워크 주소는 Cloudflare가 연결을 처리하면서 받습니다.</li>
 <li>국외 이전: 위의 보내는 것을 Anthropic, PBC(미국)와 중계 서버를
 운영하는 Cloudflare, Inc.(미국, 이용자와 가까운 Cloudflare
 데이터센터에서 처리)로 보냅니다. 기기 안에서 알아듣지 못한 질문을 할
 때마다 암호화된 연결(TLS)로 보내며, 목적은 답을 만드는 것입니다. 중계
-서버는 위의 횟수만 이틀 동안, Anthropic은 그 회사의 약관에 따른 기간
-동안 보관합니다. 온라인 AI를 끄면 이전되지 않으며, 그래도 앱의 다른
-기능은 똑같이 쓸 수 있습니다.</li>
-<li>끄기: 나 → 데이터의 "온라인 AI 답변"을 끄면 바로 아무것도 보내지
+서버는 위의 횟수만 이틀 동안, Anthropic은 위의 기간 동안 보관합니다.
+온라인 AI를 끄면 이전되지 않으며, 그래도 앱의 다른 기능은 똑같이 쓸 수
+있습니다.
+<ul>
+<li>이전받는 자와 연락처: Anthropic, PBC(548 Market St, PMB 90375, San
+Francisco, CA 94104, United States, <a
+href="mailto:privacy@anthropic.com">privacy@anthropic.com</a>),
+Cloudflare, Inc.(101 Townsend St, San Francisco, CA 94107, United
+States, <a
+href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>)</li>
+<li>근거: 어시스턴트의 답변을 제공하는 서비스 계약을 이행하는 데 필요한
+처리위탁으로, 개인정보 보호법 제28조의8 제1항 제3호 가목에 따라 이
+처리방침에 공개합니다.</li>
+</ul></li>
+<li>끄기: 전체 → 데이터의 "온라인 AI 답변"을 끄면 바로 아무것도 보내지
 않습니다. 중계 서버에 남은 횟수는 이틀 뒤 저절로 지워집니다.</li>
 </ul></li>
 <li><strong>문의 메일</strong>: "문의하기"나 "오류 제보"를 누르면 메일
@@ -258,19 +270,32 @@ to-dos, goals, the advertising ID, email addresses, contacts.</li>
 back to the app. The relay does not store questions or answers; to count
 daily and hourly use it keeps only counts, under a one-way transform of
 the device number and of the network address, for two days. Anthropic
-processes the request to write the answer; under its commercial terms
-and privacy policy it may keep it for a limited time, for example to
-prevent abuse, and does not use it to train its models. Cloudflare
-receives your network address in handling the connection.</li>
+processes the request to write the answer and deletes the question and
+the answer automatically within 30 days. Requests flagged for breaking
+its usage policy may be kept for up to 2 years (inputs and outputs) and
+their safety scores for up to 7 years. Under Anthropic's commercial
+terms, this content is not used to train its models. Cloudflare receives
+your network address in handling the connection.</li>
 <li>Transfer abroad: what is sent goes to Anthropic, PBC (United States)
 and to Cloudflare, Inc. (United States; handled in the Cloudflare data
 centre nearest you), which runs the relay, over an encrypted connection
 (TLS) each time you ask something the device did not understand, only to
 write the answer. The relay keeps the counts above for two days;
-Anthropic keeps requests for the period its terms set. If you turn the
-online AI off, nothing is transferred, and every other feature works the
-same.</li>
-<li>Turning it off: switch off "online AI answers" under Me → Data and
+Anthropic keeps requests for the periods above. If you turn the online
+AI off, nothing is transferred, and every other feature works the same.
+<ul>
+<li>Recipients and contacts: Anthropic, PBC (548 Market St, PMB 90375,
+San Francisco, CA 94104, United States, <a
+href="mailto:privacy@anthropic.com">privacy@anthropic.com</a>);
+Cloudflare, Inc. (101 Townsend St, San Francisco, CA 94107, United
+States, <a
+href="mailto:privacyquestions@cloudflare.com">privacyquestions@cloudflare.com</a>).</li>
+<li>Basis: processing entrusted to them as needed to provide the
+assistant's answers under the service, disclosed in this policy under
+Article 28-8(1)(iii)(a) of Korea's Personal Information Protection
+Act.</li>
+</ul></li>
+<li>Turning it off: switch off "online AI answers" under More → Data and
 nothing more is sent. The counts left on the relay expire on their own
 after two days.</li>
 </ul></li>
